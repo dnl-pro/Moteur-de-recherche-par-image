@@ -1,0 +1,24 @@
+# Deep Learning
+torch>=2.1.0
+torchvision>=0.16.0
+
+# Recherche vectorielle
+faiss-cpu>=1.7.4
+
+# Data & Science
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+
+# Images
+Pillow>=10.0.0
+
+# Visualisation
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Déploiement
+streamlit>=1.28.0
+
+# Utilitaires
+tqdm>=4.66.0
